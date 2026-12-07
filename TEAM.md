@@ -4,7 +4,7 @@ Tên nhóm: cá nhân (nhóm 1 người) · Lớp: L3B · Repo: K5-L3B-Track3-Da
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Vũ Nam Khánh | 2A202604112 | Làm toàn bộ CP1–CP4 (cá nhân) | chưa |
+| 1 | Vũ Nam Khánh | 2A202604112 | Làm toàn bộ CP1–CP4 (cá nhân) | đã nộp |
 
 # Cá nhân
 
